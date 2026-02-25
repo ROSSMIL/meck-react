@@ -10,4 +10,6 @@
   justify-content: center;
   gap: 40px;
   padding: 50px;
+
+  align-items: flex-start;
 }
