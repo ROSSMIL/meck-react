@@ -1,0 +1,40 @@
+.listWrapper {
+  background-color: #718eff;
+  padding: 30px;
+  border-radius: 10px;
+  width: 550px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.listTitle {
+  color: #000;
+  font-size: 28px;
+  font-weight: 900;
+  margin-bottom: 30px;
+  text-align: center;
+}
+
+.postsContainer {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.nextButton {
+  margin-top: 20px;
+  background-color: #3b5998;
+  color: white;
+  border: none;
+  padding: 10px 30px;
+  border-radius: 20px;
+  font-weight: bold;
+  cursor: pointer;
+  align-self: flex-end;
+}
+
+.nextButton:hover {
+  background-color: #2d4373;
+}

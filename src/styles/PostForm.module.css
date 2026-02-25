@@ -1,0 +1,43 @@
+.formContainer {
+  background-color: #5c7cfa;
+  padding: 40px 30px;
+  border-radius: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.formContainer h3 {
+  color: #000;
+  font-size: 24px;
+  margin: 0 0 10px 0;
+  text-align: center;
+}
+
+.formContainer input,
+.formContainer textarea {
+  background: transparent;
+  border: none;
+  border-bottom: 1.5px solid #000;
+  color: #000;
+  padding: 10px 0;
+  font-size: 16px;
+  outline: none;
+}
+
+.formContainer input::placeholder,
+.formContainer textarea::placeholder {
+  color: rgba(0, 0, 0, 0.5);
+}
+
+.formContainer button {
+  background-color: #3b5998;
+  color: white;
+  border: none;
+  padding: 12px 24px;
+  border-radius: 4px;
+  align-self: flex-end;
+  font-weight: bold;
+  cursor: pointer;
+  margin-top: 10px;
+}

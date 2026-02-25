@@ -1,0 +1,13 @@
+.appWrapper {
+  background-color: #8cd9ff;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.mainContent {
+  display: flex;
+  justify-content: center;
+  gap: 40px;
+  padding: 50px;
+}
